@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 15:33 UTC",
+  "updated": "2026-12-04 08:46 UTC",
   "alerts": [
     {
       "uid": "BETA|Stone Michael Robert|2026-11-27|20000.0|17.053",
@@ -988,45 +988,6 @@
       "price": 103.3988,
       "totalValue": 124078.56,
       "secLink": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034881/rdgdoc.xml"
-    },
-    {
-      "uid": "SIRI|BERKSHIRE HATHAWAY INC|2026-11-03|113348.0|30.233",
-      "symbol": "SIRI",
-      "companyName": "SIRIUS XM HOLDINGS INC.",
-      "reportingName": "BERKSHIRE HATHAWAY INC",
-      "title": "",
-      "transactionDate": "2026-11-03",
-      "filingDatetime": "2026-11-03 21:30 ET",
-      "shares": 113348.0,
-      "price": 30.233,
-      "totalValue": 3426850.08,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/315090/000119312526445930/ownership.xml"
-    },
-    {
-      "uid": "LRN|Haggart Dylan G.|2026-11-03|5000.0|74.07",
-      "symbol": "LRN",
-      "companyName": "Stride, Inc.",
-      "reportingName": "Haggart Dylan G.",
-      "title": "",
-      "transactionDate": "2026-11-03",
-      "filingDatetime": "2026-11-03 20:34 ET",
-      "shares": 5000.0,
-      "price": 74.07,
-      "totalValue": 370350.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1157408/000121390026115698/ownership.xml"
-    },
-    {
-      "uid": "LRN|Haggart Dylan G.|2026-11-03|31357.0|75.04",
-      "symbol": "LRN",
-      "companyName": "Stride, Inc.",
-      "reportingName": "Haggart Dylan G.",
-      "title": "",
-      "transactionDate": "2026-11-03",
-      "filingDatetime": "2026-11-03 20:34 ET",
-      "shares": 31357.0,
-      "price": 75.04,
-      "totalValue": 2353029.28,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1157408/000121390026115698/ownership.xml"
     }
   ]
 }
