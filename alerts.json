@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-04 08:46 UTC",
+  "updated": "2026-12-04 21:19 UTC",
   "alerts": [
+    {
+      "uid": "HSIC|DANIEL WILLIAM K|2026-12-03|10000.0|83.313",
+      "symbol": "HSIC",
+      "companyName": "HENRY SCHEIN INC",
+      "reportingName": "DANIEL WILLIAM K",
+      "title": "",
+      "transactionDate": "2026-12-03",
+      "filingDatetime": "2026-12-04 16:12 ET",
+      "shares": 10000.0,
+      "price": 83.313,
+      "totalValue": 833130.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1000228/000119312526488362/ownership.xml"
+    },
     {
       "uid": "BETA|Stone Michael Robert|2026-11-27|20000.0|17.053",
       "symbol": "BETA",
