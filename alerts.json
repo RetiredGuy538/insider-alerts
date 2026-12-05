@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 21:19 UTC",
+  "updated": "2026-12-05 02:58 UTC",
   "alerts": [
     {
       "uid": "HSIC|DANIEL WILLIAM K|2026-12-03|10000.0|83.313",
@@ -938,19 +938,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1224027/000119312526450443/ownership.xml"
     },
     {
-      "uid": "FLOC|Fairbanks Jonathan B.|2026-11-04|15140.0|19.3477",
-      "symbol": "FLOC",
-      "companyName": "Flowco Holdings Inc.",
-      "reportingName": "Fairbanks Jonathan B.",
-      "title": "",
-      "transactionDate": "2026-11-04",
-      "filingDatetime": "2026-11-05 20:30 ET",
-      "shares": 15140.0,
-      "price": 19.3477,
-      "totalValue": 292924.18,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/2035149/000119312526450429/ownership.xml"
-    },
-    {
       "uid": "MTDR|Calvert Christopher P|2026-11-05|2000.0|52.57",
       "symbol": "MTDR",
       "companyName": "Matador Resources Co",
@@ -962,45 +949,6 @@
       "price": 52.57,
       "totalValue": 105140.0,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1520006/000202028626000011/wk-form4_1793923101.xml"
-    },
-    {
-      "uid": "LSCC|Tamer Ford|2026-11-04|2894.0|101.7849",
-      "symbol": "LSCC",
-      "companyName": "LATTICE SEMICONDUCTOR CORP",
-      "reportingName": "Tamer Ford",
-      "title": "President & CEO",
-      "transactionDate": "2026-11-04",
-      "filingDatetime": "2026-11-04 14:35 ET",
-      "shares": 2894.0,
-      "price": 101.7849,
-      "totalValue": 294565.5,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034881/rdgdoc.xml"
-    },
-    {
-      "uid": "LSCC|Tamer Ford|2026-11-04|5696.0|102.7116",
-      "symbol": "LSCC",
-      "companyName": "LATTICE SEMICONDUCTOR CORP",
-      "reportingName": "Tamer Ford",
-      "title": "President & CEO",
-      "transactionDate": "2026-11-04",
-      "filingDatetime": "2026-11-04 14:35 ET",
-      "shares": 5696.0,
-      "price": 102.7116,
-      "totalValue": 585045.27,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034881/rdgdoc.xml"
-    },
-    {
-      "uid": "LSCC|Tamer Ford|2026-11-04|1200.0|103.3988",
-      "symbol": "LSCC",
-      "companyName": "LATTICE SEMICONDUCTOR CORP",
-      "reportingName": "Tamer Ford",
-      "title": "President & CEO",
-      "transactionDate": "2026-11-04",
-      "filingDatetime": "2026-11-04 14:35 ET",
-      "shares": 1200.0,
-      "price": 103.3988,
-      "totalValue": 124078.56,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/855658/000143774926034881/rdgdoc.xml"
     }
   ]
 }
