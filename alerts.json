@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 02:58 UTC",
+  "updated": "2026-12-07 05:54 UTC",
   "alerts": [
     {
       "uid": "HSIC|DANIEL WILLIAM K|2026-12-03|10000.0|83.313",
@@ -821,19 +821,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1050441/000144189026000007/wk-form4_1794511770.xml"
     },
     {
-      "uid": "ADTN|STANTON THOMAS R|2026-11-06|150000.0|4.006",
-      "symbol": "ADTN",
-      "companyName": "ADTRAN Holdings, Inc.",
-      "reportingName": "STANTON THOMAS R",
-      "title": "Chairman & CEO",
-      "transactionDate": "2026-11-06",
-      "filingDatetime": "2026-11-09 18:53 ET",
-      "shares": 150000.0,
-      "price": 4.006,
-      "totalValue": 600900.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/926282/000119312526454019/ownership.xml"
-    },
-    {
       "uid": "ROK|Moret Blake D.|2026-11-09|1039.0|385.5906",
       "symbol": "ROK",
       "companyName": "ROCKWELL AUTOMATION, INC",
@@ -871,84 +858,6 @@
       "price": 387.4354,
       "totalValue": 213089.47,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1024478/000151515426000003/wk-form4_1794264488.xml"
-    },
-    {
-      "uid": "LRN|Haggart Dylan G.|2026-11-05|5393.0|74.07",
-      "symbol": "LRN",
-      "companyName": "Stride, Inc.",
-      "reportingName": "Haggart Dylan G.",
-      "title": "",
-      "transactionDate": "2026-11-05",
-      "filingDatetime": "2026-11-09 17:38 ET",
-      "shares": 5393.0,
-      "price": 74.07,
-      "totalValue": 399459.51,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1157408/000121390026117633/ownership.xml"
-    },
-    {
-      "uid": "LRN|Haggart Dylan G.|2026-11-05|100000.0|74.88",
-      "symbol": "LRN",
-      "companyName": "Stride, Inc.",
-      "reportingName": "Haggart Dylan G.",
-      "title": "",
-      "transactionDate": "2026-11-05",
-      "filingDatetime": "2026-11-09 17:38 ET",
-      "shares": 100000.0,
-      "price": 74.88,
-      "totalValue": 7488000.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1157408/000121390026117633/ownership.xml"
-    },
-    {
-      "uid": "LRN|Haggart Dylan G.|2026-11-05|2880.0|74.52",
-      "symbol": "LRN",
-      "companyName": "Stride, Inc.",
-      "reportingName": "Haggart Dylan G.",
-      "title": "",
-      "transactionDate": "2026-11-05",
-      "filingDatetime": "2026-11-09 17:38 ET",
-      "shares": 2880.0,
-      "price": 74.52,
-      "totalValue": 214617.6,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1157408/000121390026117633/ownership.xml"
-    },
-    {
-      "uid": "GFS|LAZAR JACK R|2026-11-06|10000.0|38.0",
-      "symbol": "GFS",
-      "companyName": "GLOBALFOUNDRIES Inc.",
-      "reportingName": "LAZAR JACK R",
-      "title": "",
-      "transactionDate": "2026-11-06",
-      "filingDatetime": "2026-11-09 17:21 ET",
-      "shares": 10000.0,
-      "price": 38.0,
-      "totalValue": 380000.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1277624/000170904826000266/wk-form4_1794262871.xml"
-    },
-    {
-      "uid": "MTUS|RICE RONALD A|2026-11-05|10000.0|16.61",
-      "symbol": "MTUS",
-      "companyName": "Metallus Inc.",
-      "reportingName": "RICE RONALD A",
-      "title": "",
-      "transactionDate": "2026-11-05",
-      "filingDatetime": "2026-11-05 21:00 ET",
-      "shares": 10000.0,
-      "price": 16.61,
-      "totalValue": 166100.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1224027/000119312526450443/ownership.xml"
-    },
-    {
-      "uid": "MTDR|Calvert Christopher P|2026-11-05|2000.0|52.57",
-      "symbol": "MTDR",
-      "companyName": "Matador Resources Co",
-      "reportingName": "Calvert Christopher P",
-      "title": "EVP and CFO",
-      "transactionDate": "2026-11-05",
-      "filingDatetime": "2026-11-05 18:58 ET",
-      "shares": 2000.0,
-      "price": 52.57,
-      "totalValue": 105140.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1520006/000202028626000011/wk-form4_1793923101.xml"
     }
   ]
 }
