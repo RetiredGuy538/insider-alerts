@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-07 05:54 UTC",
+  "updated": "2026-12-08 02:45 UTC",
   "alerts": [
+    {
+      "uid": "ABTC|Mateen Justin|2026-12-04|25000.0|4.7448",
+      "symbol": "ABTC",
+      "companyName": "American Bitcoin Corp.",
+      "reportingName": "Mateen Justin",
+      "title": "",
+      "transactionDate": "2026-12-04",
+      "filingDatetime": "2026-12-07 21:00 ET",
+      "shares": 25000.0,
+      "price": 4.7448,
+      "totalValue": 118620.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1712500/000119312526490050/ownership.xml"
+    },
+    {
+      "uid": "ABTC|Mateen Justin|2026-12-03|395000.0|5.0643",
+      "symbol": "ABTC",
+      "companyName": "American Bitcoin Corp.",
+      "reportingName": "Mateen Justin",
+      "title": "",
+      "transactionDate": "2026-12-03",
+      "filingDatetime": "2026-12-07 21:00 ET",
+      "shares": 395000.0,
+      "price": 5.0643,
+      "totalValue": 2000398.5,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1712500/000119312526490050/ownership.xml"
+    },
+    {
+      "uid": "FSBC|Perry-Smith Robert Truxtun|2026-12-07|5000.0|39.69",
+      "symbol": "FSBC",
+      "companyName": "FIVE STAR BANCORP",
+      "reportingName": "Perry-Smith Robert Truxtun",
+      "title": "",
+      "transactionDate": "2026-12-07",
+      "filingDatetime": "2026-12-07 20:36 ET",
+      "shares": 5000.0,
+      "price": 39.69,
+      "totalValue": 198450.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1275168/000162828026077780/wk-form4_1796693794.xml"
+    },
     {
       "uid": "HSIC|DANIEL WILLIAM K|2026-12-03|10000.0|83.313",
       "symbol": "HSIC",
