@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-08 02:45 UTC",
+  "updated": "2026-12-08 23:53 UTC",
   "alerts": [
+    {
+      "uid": "TMS|Shiiba Kevin Rikio|2026-12-07|26403.0|4.23",
+      "symbol": "TMS",
+      "companyName": "Teamshares Inc",
+      "reportingName": "Shiiba Kevin Rikio",
+      "title": "Chief Technology Officer",
+      "transactionDate": "2026-12-07",
+      "filingDatetime": "2026-12-08 18:30 ET",
+      "shares": 26403.0,
+      "price": 4.23,
+      "totalValue": 111684.69,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026077984/wk-form4_1796772610.xml"
+    },
     {
       "uid": "ABTC|Mateen Justin|2026-12-04|25000.0|4.7448",
       "symbol": "ABTC",
