@@ -1,6 +1,71 @@
 {
-  "updated": "2026-12-09 09:17 UTC",
+  "updated": "2026-12-10 03:53 UTC",
   "alerts": [
+    {
+      "uid": "CTRN|Faw Benjamin Taylor|2026-12-04|5000.0|37.0",
+      "symbol": "CTRN",
+      "companyName": "Citi Trends Inc",
+      "reportingName": "Faw Benjamin Taylor",
+      "title": "",
+      "transactionDate": "2026-12-04",
+      "filingDatetime": "2026-12-09 21:00 ET",
+      "shares": 5000.0,
+      "price": 37.0,
+      "totalValue": 185000.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926136043/tm2631409-1_4seq1.xml"
+    },
+    {
+      "uid": "QTRX|Flynn Karen|2026-12-08|55098.0|2.83",
+      "symbol": "QTRX",
+      "companyName": "Quanterix Corp",
+      "reportingName": "Flynn Karen",
+      "title": "",
+      "transactionDate": "2026-12-08",
+      "filingDatetime": "2026-12-09 20:09 ET",
+      "shares": 55098.0,
+      "price": 2.83,
+      "totalValue": 155927.34,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1503274/000155359926000004/primarydocument.xml"
+    },
+    {
+      "uid": "QTRX|Flynn Karen|2026-12-07|43323.0|2.7",
+      "symbol": "QTRX",
+      "companyName": "Quanterix Corp",
+      "reportingName": "Flynn Karen",
+      "title": "",
+      "transactionDate": "2026-12-07",
+      "filingDatetime": "2026-12-09 20:09 ET",
+      "shares": 43323.0,
+      "price": 2.7,
+      "totalValue": 116972.1,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1503274/000155359926000004/primarydocument.xml"
+    },
+    {
+      "uid": "REI|Johl Sundip Singh|2026-12-09|141491.0|1.0053",
+      "symbol": "REI",
+      "companyName": "RING ENERGY, INC.",
+      "reportingName": "Johl Sundip Singh",
+      "title": "EVP, Chief Financial Officer",
+      "transactionDate": "2026-12-09",
+      "filingDatetime": "2026-12-09 19:19 ET",
+      "shares": 141491.0,
+      "price": 1.0053,
+      "totalValue": 142240.9,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1384195/000162828026078252/wk-form4_1796861942.xml"
+    },
+    {
+      "uid": "UWMC|OCO Capital GP LLC|2026-12-08|5685000.0|1.08",
+      "symbol": "UWMC",
+      "companyName": "UWM Holdings Corp",
+      "reportingName": "OCO Capital GP LLC",
+      "title": "",
+      "transactionDate": "2026-12-08",
+      "filingDatetime": "2026-12-09 19:16 ET",
+      "shares": 5685000.0,
+      "price": 1.08,
+      "totalValue": 6139800.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1783398/000094562126001516/form4.xml"
+    },
     {
       "uid": "FSBC|Perry-Smith Robert Truxtun|2026-12-08|5000.0|39.49",
       "symbol": "FSBC",
@@ -860,19 +925,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1191420/000119142026000014/wk-form4_1794534219.xml"
     },
     {
-      "uid": "VISN|Watts Claudius E. IV|2026-11-09|200000.0|4.1553",
-      "symbol": "VISN",
-      "companyName": "Vistance Networks, Inc.",
-      "reportingName": "Watts Claudius E. IV",
-      "title": "",
-      "transactionDate": "2026-11-09",
-      "filingDatetime": "2026-11-12 20:14 ET",
-      "shares": 200000.0,
-      "price": 4.1553,
-      "totalValue": 831060.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1408738/000119312526458972/ownership.xml"
-    },
-    {
       "uid": "EGBN|Curley Stephen Russell|2026-11-10|4393.0|34.05",
       "symbol": "EGBN",
       "companyName": "EAGLE BANCORP INC",
@@ -884,45 +936,6 @@
       "price": 34.05,
       "totalValue": 149581.65,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1050441/000144189026000007/wk-form4_1794511770.xml"
-    },
-    {
-      "uid": "ROK|Moret Blake D.|2026-11-09|1039.0|385.5906",
-      "symbol": "ROK",
-      "companyName": "ROCKWELL AUTOMATION, INC",
-      "reportingName": "Moret Blake D.",
-      "title": "President and CEO",
-      "transactionDate": "2026-11-09",
-      "filingDatetime": "2026-11-09 17:48 ET",
-      "shares": 1039.0,
-      "price": 385.5906,
-      "totalValue": 400628.63,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1024478/000151515426000003/wk-form4_1794264488.xml"
-    },
-    {
-      "uid": "ROK|Moret Blake D.|2026-11-09|2411.0|386.4502",
-      "symbol": "ROK",
-      "companyName": "ROCKWELL AUTOMATION, INC",
-      "reportingName": "Moret Blake D.",
-      "title": "President and CEO",
-      "transactionDate": "2026-11-09",
-      "filingDatetime": "2026-11-09 17:48 ET",
-      "shares": 2411.0,
-      "price": 386.4502,
-      "totalValue": 931731.43,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1024478/000151515426000003/wk-form4_1794264488.xml"
-    },
-    {
-      "uid": "ROK|Moret Blake D.|2026-11-09|550.0|387.4354",
-      "symbol": "ROK",
-      "companyName": "ROCKWELL AUTOMATION, INC",
-      "reportingName": "Moret Blake D.",
-      "title": "President and CEO",
-      "transactionDate": "2026-11-09",
-      "filingDatetime": "2026-11-09 17:48 ET",
-      "shares": 550.0,
-      "price": 387.4354,
-      "totalValue": 213089.47,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1024478/000151515426000003/wk-form4_1794264488.xml"
     }
   ]
 }
