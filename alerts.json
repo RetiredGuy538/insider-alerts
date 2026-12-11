@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-10 03:53 UTC",
+  "updated": "2026-12-11 06:20 UTC",
   "alerts": [
+    {
+      "uid": "SKYD|Cardinale Gerald J.|2026-12-08|1510343.0|6.514",
+      "symbol": "SKYD",
+      "companyName": "Skydance Corp",
+      "reportingName": "Cardinale Gerald J.",
+      "title": "",
+      "transactionDate": "2026-12-08",
+      "filingDatetime": "2026-12-10 19:26 ET",
+      "shares": 1510343.0,
+      "price": 6.514,
+      "totalValue": 9838374.3,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1447258/000089534526000515/form4.xml"
+    },
     {
       "uid": "CTRN|Faw Benjamin Taylor|2026-12-04|5000.0|37.0",
       "symbol": "CTRN",
@@ -910,32 +923,6 @@
       "price": 2.6726,
       "totalValue": 187082.0,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526459008/ownership.xml"
-    },
-    {
-      "uid": "HPP|COLEMAN VICTOR J|2026-11-10|20000.0|9.1",
-      "symbol": "HPP",
-      "companyName": "Hudson Pacific Properties, Inc.",
-      "reportingName": "COLEMAN VICTOR J",
-      "title": "Chief Executive Officer",
-      "transactionDate": "2026-11-10",
-      "filingDatetime": "2026-11-12 20:43 ET",
-      "shares": 20000.0,
-      "price": 9.1,
-      "totalValue": 182000.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1191420/000119142026000014/wk-form4_1794534219.xml"
-    },
-    {
-      "uid": "EGBN|Curley Stephen Russell|2026-11-10|4393.0|34.05",
-      "symbol": "EGBN",
-      "companyName": "EAGLE BANCORP INC",
-      "reportingName": "Curley Stephen Russell",
-      "title": "President/CEO",
-      "transactionDate": "2026-11-10",
-      "filingDatetime": "2026-11-12 14:29 ET",
-      "shares": 4393.0,
-      "price": 34.05,
-      "totalValue": 149581.65,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1050441/000144189026000007/wk-form4_1794511770.xml"
     }
   ]
 }
