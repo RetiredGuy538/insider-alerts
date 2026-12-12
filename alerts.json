@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-11 06:20 UTC",
+  "updated": "2026-12-12 06:18 UTC",
   "alerts": [
+    {
+      "uid": "API|Zhao Bin|2026-12-10|38311.0|3.362",
+      "symbol": "API",
+      "companyName": "Agora, Inc.",
+      "reportingName": "Zhao Bin",
+      "title": "Chief Executive Officer",
+      "transactionDate": "2026-12-10",
+      "filingDatetime": "2026-12-11 21:00 ET",
+      "shares": 38311.0,
+      "price": 3.362,
+      "totalValue": 128801.58,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1802883/000119312526494930/ownership.xml"
+    },
     {
       "uid": "SKYD|Cardinale Gerald J.|2026-12-08|1510343.0|6.514",
       "symbol": "SKYD",
@@ -717,19 +730,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1447258/000089534526000491/form4.xml"
     },
     {
-      "uid": "SKYD|Cardinale Gerald J.|2026-11-11|63250.0|7.9061",
-      "symbol": "SKYD",
-      "companyName": "Skydance Corp",
-      "reportingName": "Cardinale Gerald J.",
-      "title": "",
-      "transactionDate": "2026-11-11",
-      "filingDatetime": "2026-11-16 21:04 ET",
-      "shares": 63250.0,
-      "price": 7.9061,
-      "totalValue": 500060.83,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1447258/000089534526000491/form4.xml"
-    },
-    {
       "uid": "KTOS|King David Arnold|2026-11-13|6000.0|33.5152",
       "symbol": "KTOS",
       "companyName": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
@@ -808,32 +808,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526464166/ownership.xml"
     },
     {
-      "uid": "STWD|Pollack Jonathan Lee|2026-11-11|85000.0|11.8361",
-      "symbol": "STWD",
-      "companyName": "STARWOOD PROPERTY TRUST, INC.",
-      "reportingName": "Pollack Jonathan Lee",
-      "title": "",
-      "transactionDate": "2026-11-11",
-      "filingDatetime": "2026-11-13 21:21 ET",
-      "shares": 85000.0,
-      "price": 11.8361,
-      "totalValue": 1006068.5,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1465128/000090514826004807/form4.xml"
-    },
-    {
-      "uid": "STWD|Pollack Jonathan Lee|2026-11-11|84800.0|11.8795",
-      "symbol": "STWD",
-      "companyName": "STARWOOD PROPERTY TRUST, INC.",
-      "reportingName": "Pollack Jonathan Lee",
-      "title": "",
-      "transactionDate": "2026-11-11",
-      "filingDatetime": "2026-11-13 21:21 ET",
-      "shares": 84800.0,
-      "price": 11.8795,
-      "totalValue": 1007381.6,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1465128/000090514826004807/form4.xml"
-    },
-    {
       "uid": "STWD|STERNLICHT BARRY S|2026-11-12|415000.0|11.5869",
       "symbol": "STWD",
       "companyName": "STARWOOD PROPERTY TRUST, INC.",
@@ -847,45 +821,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1034657/000090514826004805/form4.xml"
     },
     {
-      "uid": "STWD|STERNLICHT BARRY S|2026-11-11|830000.0|11.9146",
-      "symbol": "STWD",
-      "companyName": "STARWOOD PROPERTY TRUST, INC.",
-      "reportingName": "STERNLICHT BARRY S",
-      "title": "CEO, Chairman of the Board",
-      "transactionDate": "2026-11-11",
-      "filingDatetime": "2026-11-13 21:19 ET",
-      "shares": 830000.0,
-      "price": 11.9146,
-      "totalValue": 9889118.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1034657/000090514826004805/form4.xml"
-    },
-    {
-      "uid": "INDI|ALDRICH DAVID J|2026-11-11|130000.0|2.3",
-      "symbol": "INDI",
-      "companyName": "indie Semiconductor, Inc.",
-      "reportingName": "ALDRICH DAVID J",
-      "title": "",
-      "transactionDate": "2026-11-11",
-      "filingDatetime": "2026-11-13 20:13 ET",
-      "shares": 130000.0,
-      "price": 2.3,
-      "totalValue": 299000.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1025092/000102509226000012/ownership.xml"
-    },
-    {
-      "uid": "CTRI|Patton Charles R.|2026-11-11|11000.0|22.72",
-      "symbol": "CTRI",
-      "companyName": "Centuri Holdings, Inc.",
-      "reportingName": "Patton Charles R.",
-      "title": "",
-      "transactionDate": "2026-11-11",
-      "filingDatetime": "2026-11-13 19:17 ET",
-      "shares": 11000.0,
-      "price": 22.72,
-      "totalValue": 249920.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1473188/000198159926000141/wk-form4_1794615473.xml"
-    },
-    {
       "uid": "IOND|Abbate Michael|2026-11-12|7149.0|64.98",
       "symbol": "IOND",
       "companyName": "Ionic Digital Inc.",
@@ -896,19 +831,6 @@
       "shares": 7149.0,
       "price": 64.98,
       "totalValue": 464542.02,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/2007691/000118518526005414/ownership.xml"
-    },
-    {
-      "uid": "IOND|Abbate Michael|2026-11-11|12493.0|66.2",
-      "symbol": "IOND",
-      "companyName": "Ionic Digital Inc.",
-      "reportingName": "Abbate Michael",
-      "title": "",
-      "transactionDate": "2026-11-11",
-      "filingDatetime": "2026-11-13 18:59 ET",
-      "shares": 12493.0,
-      "price": 66.2,
-      "totalValue": 827036.6,
       "secLink": "https://www.sec.gov/Archives/edgar/data/2007691/000118518526005414/ownership.xml"
     },
     {
