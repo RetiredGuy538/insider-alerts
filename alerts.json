@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 06:18 UTC",
+  "updated": "2026-12-14 12:08 UTC",
   "alerts": [
     {
       "uid": "API|Zhao Bin|2026-12-10|38311.0|3.362",
@@ -717,32 +717,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1186884/000119312526467052/ownership.xml"
     },
     {
-      "uid": "SKYD|Cardinale Gerald J.|2026-11-13|66400.0|7.5388",
-      "symbol": "SKYD",
-      "companyName": "Skydance Corp",
-      "reportingName": "Cardinale Gerald J.",
-      "title": "",
-      "transactionDate": "2026-11-13",
-      "filingDatetime": "2026-11-16 21:04 ET",
-      "shares": 66400.0,
-      "price": 7.5388,
-      "totalValue": 500576.32,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1447258/000089534526000491/form4.xml"
-    },
-    {
-      "uid": "KTOS|King David Arnold|2026-11-13|6000.0|33.5152",
-      "symbol": "KTOS",
-      "companyName": "KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",
-      "reportingName": "King David Arnold",
-      "title": "",
-      "transactionDate": "2026-11-13",
-      "filingDatetime": "2026-11-16 20:21 ET",
-      "shares": 6000.0,
-      "price": 33.5152,
-      "totalValue": 201091.2,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1069258/000180386026000005/primary_doc.xml"
-    },
-    {
       "uid": "BRSP|Mazzei Michael|2026-11-16|228463.0|3.28",
       "symbol": "BRSP",
       "companyName": "BrightSpire Capital, Inc.",
@@ -753,19 +727,6 @@
       "shares": 228463.0,
       "price": 3.28,
       "totalValue": 749358.64,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1598424/000159842426000011/wk-form4_1794878060.xml"
-    },
-    {
-      "uid": "BRSP|Mazzei Michael|2026-11-13|80650.0|3.11",
-      "symbol": "BRSP",
-      "companyName": "BrightSpire Capital, Inc.",
-      "reportingName": "Mazzei Michael",
-      "title": "CEO",
-      "transactionDate": "2026-11-13",
-      "filingDatetime": "2026-11-16 20:14 ET",
-      "shares": 80650.0,
-      "price": 3.11,
-      "totalValue": 250821.5,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1598424/000159842426000011/wk-form4_1794878060.xml"
     },
     {
@@ -793,58 +754,6 @@
       "price": 7.42,
       "totalValue": 750302.98,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526464166/ownership.xml"
-    },
-    {
-      "uid": "KURA|WILSON TROY EDWARD|2026-11-13|98881.0|7.63",
-      "symbol": "KURA",
-      "companyName": "Kura Oncology, Inc.",
-      "reportingName": "WILSON TROY EDWARD",
-      "title": "President and CEO",
-      "transactionDate": "2026-11-13",
-      "filingDatetime": "2026-11-16 19:45 ET",
-      "shares": 98881.0,
-      "price": 7.63,
-      "totalValue": 754462.03,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526464166/ownership.xml"
-    },
-    {
-      "uid": "STWD|STERNLICHT BARRY S|2026-11-12|415000.0|11.5869",
-      "symbol": "STWD",
-      "companyName": "STARWOOD PROPERTY TRUST, INC.",
-      "reportingName": "STERNLICHT BARRY S",
-      "title": "CEO, Chairman of the Board",
-      "transactionDate": "2026-11-12",
-      "filingDatetime": "2026-11-13 21:19 ET",
-      "shares": 415000.0,
-      "price": 11.5869,
-      "totalValue": 4808563.5,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1034657/000090514826004805/form4.xml"
-    },
-    {
-      "uid": "IOND|Abbate Michael|2026-11-12|7149.0|64.98",
-      "symbol": "IOND",
-      "companyName": "Ionic Digital Inc.",
-      "reportingName": "Abbate Michael",
-      "title": "",
-      "transactionDate": "2026-11-12",
-      "filingDatetime": "2026-11-13 18:59 ET",
-      "shares": 7149.0,
-      "price": 64.98,
-      "totalValue": 464542.02,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/2007691/000118518526005414/ownership.xml"
-    },
-    {
-      "uid": "LRMR|Hamilton Thomas Edward|2026-11-12|70000.0|2.6726",
-      "symbol": "LRMR",
-      "companyName": "Larimar Therapeutics, Inc.",
-      "reportingName": "Hamilton Thomas Edward",
-      "title": "",
-      "transactionDate": "2026-11-12",
-      "filingDatetime": "2026-11-12 21:32 ET",
-      "shares": 70000.0,
-      "price": 2.6726,
-      "totalValue": 187082.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1374690/000119312526459008/ownership.xml"
     }
   ]
 }
