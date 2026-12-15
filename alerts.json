@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-14 12:08 UTC",
+  "updated": "2026-12-15 10:30 UTC",
   "alerts": [
+    {
+      "uid": "SYM|PAGLIUCA STEPHEN G|2026-12-11|68252.0|31.7579",
+      "symbol": "SYM",
+      "companyName": "Symbotic Inc.",
+      "reportingName": "PAGLIUCA STEPHEN G",
+      "title": "",
+      "transactionDate": "2026-12-11",
+      "filingDatetime": "2026-12-14 21:23 ET",
+      "shares": 68252.0,
+      "price": 31.7579,
+      "totalValue": 2167540.19,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1240386/000162828026079062/wk-form4_1797301407.xml"
+    },
+    {
+      "uid": "SYM|PAGLIUCA STEPHEN G|2026-12-11|31748.0|32.4087",
+      "symbol": "SYM",
+      "companyName": "Symbotic Inc.",
+      "reportingName": "PAGLIUCA STEPHEN G",
+      "title": "",
+      "transactionDate": "2026-12-11",
+      "filingDatetime": "2026-12-14 21:23 ET",
+      "shares": 31748.0,
+      "price": 32.4087,
+      "totalValue": 1028911.41,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1240386/000162828026079062/wk-form4_1797301407.xml"
+    },
     {
       "uid": "API|Zhao Bin|2026-12-10|38311.0|3.362",
       "symbol": "API",
