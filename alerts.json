@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-15 10:30 UTC",
+  "updated": "2026-12-16 06:18 UTC",
   "alerts": [
+    {
+      "uid": "ONEW|Singleton Philip Austin Jr.|2026-12-11|24595.0|8.4",
+      "symbol": "ONEW",
+      "companyName": "OneWater Marine Inc.",
+      "reportingName": "Singleton Philip Austin Jr.",
+      "title": "Executive Chairman",
+      "transactionDate": "2026-12-11",
+      "filingDatetime": "2026-12-15 20:29 ET",
+      "shares": 24595.0,
+      "price": 8.4,
+      "totalValue": 206598.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1772921/000177292126000088/wk-form4_1797384594.xml"
+    },
     {
       "uid": "SYM|PAGLIUCA STEPHEN G|2026-12-11|68252.0|31.7579",
       "symbol": "SYM",
