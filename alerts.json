@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-17 01:53 UTC",
+  "updated": "2026-12-17 18:11 UTC",
   "alerts": [
+    {
+      "uid": "TFSL|Weir Daniel F|2026-12-15|16500.0|14.01",
+      "symbol": "TFSL",
+      "companyName": "TFS Financial CORP",
+      "reportingName": "Weir Daniel F",
+      "title": "",
+      "transactionDate": "2026-12-15",
+      "filingDatetime": "2026-12-17 12:54 ET",
+      "shares": 16500.0,
+      "price": 14.01,
+      "totalValue": 231165.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1381668/000193666326000012/wk-form4_1797530045.xml"
+    },
     {
       "uid": "CE|Kyrish Chuck|2026-12-15|3000.0|41.505",
       "symbol": "CE",
