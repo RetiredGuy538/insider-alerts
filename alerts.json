@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-16 21:29 UTC",
+  "updated": "2026-12-17 01:53 UTC",
   "alerts": [
+    {
+      "uid": "CE|Kyrish Chuck|2026-12-15|3000.0|41.505",
+      "symbol": "CE",
+      "companyName": "Celanese Corp",
+      "reportingName": "Kyrish Chuck",
+      "title": "SVP & CFO",
+      "transactionDate": "2026-12-15",
+      "filingDatetime": "2026-12-16 20:31 ET",
+      "shares": 3000.0,
+      "price": 41.505,
+      "totalValue": 124515.0,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1306830/000200066026000006/wk-form4_1797471091.xml"
+    },
     {
       "uid": "ONEW|Singleton Philip Austin Jr.|2026-12-11|24595.0|8.4",
       "symbol": "ONEW",
@@ -717,19 +730,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1693736/000095010326017804/ownership.xml"
     },
     {
-      "uid": "EQPT|Schlacks Jabbok|2026-11-16|16972.0|14.73",
-      "symbol": "EQPT",
-      "companyName": "EquipmentShare.com Inc",
-      "reportingName": "Schlacks Jabbok",
-      "title": "Founder & CEO /",
-      "transactionDate": "2026-11-16",
-      "filingDatetime": "2026-11-18 20:09 ET",
-      "shares": 16972.0,
-      "price": 14.73,
-      "totalValue": 249997.56,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1693736/000095010326017803/ownership.xml"
-    },
-    {
       "uid": "SLRC|GROSS MICHAEL S|2026-11-17|10000.0|11.1137",
       "symbol": "SLRC",
       "companyName": "SLR Investment Corp.",
@@ -741,58 +741,6 @@
       "price": 11.1137,
       "totalValue": 111137.0,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1186884/000119312526467052/ownership.xml"
-    },
-    {
-      "uid": "SLRC|GROSS MICHAEL S|2026-11-16|10000.0|11.4998",
-      "symbol": "SLRC",
-      "companyName": "SLR Investment Corp.",
-      "reportingName": "GROSS MICHAEL S",
-      "title": "See Remarks",
-      "transactionDate": "2026-11-16",
-      "filingDatetime": "2026-11-18 16:00 ET",
-      "shares": 10000.0,
-      "price": 11.4998,
-      "totalValue": 114998.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1186884/000119312526467052/ownership.xml"
-    },
-    {
-      "uid": "BRSP|Mazzei Michael|2026-11-16|228463.0|3.28",
-      "symbol": "BRSP",
-      "companyName": "BrightSpire Capital, Inc.",
-      "reportingName": "Mazzei Michael",
-      "title": "CEO",
-      "transactionDate": "2026-11-16",
-      "filingDatetime": "2026-11-16 20:14 ET",
-      "shares": 228463.0,
-      "price": 3.28,
-      "totalValue": 749358.64,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1598424/000159842426000011/wk-form4_1794878060.xml"
-    },
-    {
-      "uid": "MP|Corbett Ryan|2026-11-16|3500.0|36.75",
-      "symbol": "MP",
-      "companyName": "MP Materials Corp. / DE",
-      "reportingName": "Corbett Ryan",
-      "title": "Chief Financial Officer",
-      "transactionDate": "2026-11-16",
-      "filingDatetime": "2026-11-16 20:10 ET",
-      "shares": 3500.0,
-      "price": 36.75,
-      "totalValue": 128625.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1801368/000183168626000012/wk-form4_1794877813.xml"
-    },
-    {
-      "uid": "KURA|WILSON TROY EDWARD|2026-11-16|101119.0|7.42",
-      "symbol": "KURA",
-      "companyName": "Kura Oncology, Inc.",
-      "reportingName": "WILSON TROY EDWARD",
-      "title": "President and CEO",
-      "transactionDate": "2026-11-16",
-      "filingDatetime": "2026-11-16 19:45 ET",
-      "shares": 101119.0,
-      "price": 7.42,
-      "totalValue": 750302.98,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1422143/000119312526464166/ownership.xml"
     }
   ]
 }
