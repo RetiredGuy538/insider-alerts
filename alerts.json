@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17 22:03 UTC",
+  "updated": "2026-12-18 01:29 UTC",
   "alerts": [
     {
       "uid": "TFSL|Weir Daniel F|2026-12-15|16500.0|14.01",
@@ -652,19 +652,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026075233/wk-form4_1795205771.xml"
     },
     {
-      "uid": "SCM|Ladd Robert T.|2026-11-17|30000.0|6.57",
-      "symbol": "SCM",
-      "companyName": "Stellus Capital Investment Corp",
-      "reportingName": "Ladd Robert T.",
-      "title": "President and CEO",
-      "transactionDate": "2026-11-17",
-      "filingDatetime": "2026-11-19 20:02 ET",
-      "shares": 30000.0,
-      "price": 6.57,
-      "totalValue": 197100.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1551901/000110465926130305/tm2630328-1_4seq1.xml"
-    },
-    {
       "uid": "USAR|BLITZER MICHAEL|2026-11-18|100000.0|6.6412",
       "symbol": "USAR",
       "companyName": "USA Rare Earth, Inc.",
@@ -675,32 +662,6 @@
       "shares": 100000.0,
       "price": 6.6412,
       "totalValue": 664120.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1458423/000145842326000012/wk-form4_1795051595.xml"
-    },
-    {
-      "uid": "USAR|BLITZER MICHAEL|2026-11-17|100000.0|6.7155",
-      "symbol": "USAR",
-      "companyName": "USA Rare Earth, Inc.",
-      "reportingName": "BLITZER MICHAEL",
-      "title": "",
-      "transactionDate": "2026-11-17",
-      "filingDatetime": "2026-11-18 20:26 ET",
-      "shares": 100000.0,
-      "price": 6.7155,
-      "totalValue": 671550.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1458423/000145842326000012/wk-form4_1795051595.xml"
-    },
-    {
-      "uid": "USAR|BLITZER MICHAEL|2026-11-17|250000.0|6.6439",
-      "symbol": "USAR",
-      "companyName": "USA Rare Earth, Inc.",
-      "reportingName": "BLITZER MICHAEL",
-      "title": "",
-      "transactionDate": "2026-11-17",
-      "filingDatetime": "2026-11-18 20:26 ET",
-      "shares": 250000.0,
-      "price": 6.6439,
-      "totalValue": 1660975.0,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1458423/000145842326000012/wk-form4_1795051595.xml"
     },
     {
@@ -715,45 +676,6 @@
       "price": 6.75,
       "totalValue": 111172.5,
       "secLink": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526467461/ownership.xml"
-    },
-    {
-      "uid": "RMIX|Rees-Jones David|2026-11-17|100000.0|6.2",
-      "symbol": "RMIX",
-      "companyName": "Suncrete, Inc.",
-      "reportingName": "Rees-Jones David",
-      "title": "",
-      "transactionDate": "2026-11-17",
-      "filingDatetime": "2026-11-18 20:14 ET",
-      "shares": 100000.0,
-      "price": 6.2,
-      "totalValue": 620000.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526467461/ownership.xml"
-    },
-    {
-      "uid": "EQPT|Schlacks William J.|2026-11-17|10000.0|14.54",
-      "symbol": "EQPT",
-      "companyName": "EquipmentShare.com Inc",
-      "reportingName": "Schlacks William J.",
-      "title": "Founder & President",
-      "transactionDate": "2026-11-17",
-      "filingDatetime": "2026-11-18 20:10 ET",
-      "shares": 10000.0,
-      "price": 14.54,
-      "totalValue": 145400.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1693736/000095010326017804/ownership.xml"
-    },
-    {
-      "uid": "SLRC|GROSS MICHAEL S|2026-11-17|10000.0|11.1137",
-      "symbol": "SLRC",
-      "companyName": "SLR Investment Corp.",
-      "reportingName": "GROSS MICHAEL S",
-      "title": "See Remarks",
-      "transactionDate": "2026-11-17",
-      "filingDatetime": "2026-11-18 16:00 ET",
-      "shares": 10000.0,
-      "price": 11.1137,
-      "totalValue": 111137.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1186884/000119312526467052/ownership.xml"
     }
   ]
 }
