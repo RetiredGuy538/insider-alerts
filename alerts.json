@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-18 17:57 UTC",
+  "updated": "2026-12-18 21:40 UTC",
   "alerts": [
+    {
+      "uid": "ZVIA|Topline Capital Management, LLC|2026-12-18|790689.0|0.79",
+      "symbol": "ZVIA",
+      "companyName": "Zevia PBC",
+      "reportingName": "Topline Capital Management, LLC",
+      "title": "",
+      "transactionDate": "2026-12-18",
+      "filingDatetime": "2026-12-18 16:39 ET",
+      "shares": 790689.0,
+      "price": 0.79,
+      "totalValue": 624644.31,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1792547/000179254926000043/primary_doc.xml"
+    },
+    {
+      "uid": "ZVIA|Topline Capital Management, LLC|2026-12-17|699734.0|0.76",
+      "symbol": "ZVIA",
+      "companyName": "Zevia PBC",
+      "reportingName": "Topline Capital Management, LLC",
+      "title": "",
+      "transactionDate": "2026-12-17",
+      "filingDatetime": "2026-12-18 16:39 ET",
+      "shares": 699734.0,
+      "price": 0.76,
+      "totalValue": 531797.84,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1792547/000179254926000043/primary_doc.xml"
+    },
     {
       "uid": "TFSL|Weir Daniel F|2026-12-15|16500.0|14.01",
       "symbol": "TFSL",
