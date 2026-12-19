@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18 21:40 UTC",
+  "updated": "2026-12-19 00:54 UTC",
   "alerts": [
     {
       "uid": "ZVIA|Topline Capital Management, LLC|2026-12-18|790689.0|0.79",
@@ -676,32 +676,6 @@
       "price": 53.78,
       "totalValue": 268900.0,
       "secLink": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026075233/wk-form4_1795205771.xml"
-    },
-    {
-      "uid": "USAR|BLITZER MICHAEL|2026-11-18|100000.0|6.6412",
-      "symbol": "USAR",
-      "companyName": "USA Rare Earth, Inc.",
-      "reportingName": "BLITZER MICHAEL",
-      "title": "",
-      "transactionDate": "2026-11-18",
-      "filingDatetime": "2026-11-18 20:26 ET",
-      "shares": 100000.0,
-      "price": 6.6412,
-      "totalValue": 664120.0,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/1458423/000145842326000012/wk-form4_1795051595.xml"
-    },
-    {
-      "uid": "RMIX|Rees-Jones David|2026-11-18|16470.0|6.75",
-      "symbol": "RMIX",
-      "companyName": "Suncrete, Inc.",
-      "reportingName": "Rees-Jones David",
-      "title": "",
-      "transactionDate": "2026-11-18",
-      "filingDatetime": "2026-11-18 20:14 ET",
-      "shares": 16470.0,
-      "price": 6.75,
-      "totalValue": 111172.5,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/2094433/000119312526467461/ownership.xml"
     }
   ]
 }
