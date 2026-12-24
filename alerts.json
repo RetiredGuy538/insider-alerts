@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 23:47 UTC",
+  "updated": "2026-12-24 04:41 UTC",
   "alerts": [
     {
       "uid": "PSUS|Bakst Evan|2026-12-22|13580.0|36.82",
@@ -405,19 +405,6 @@
       "secLink": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026076029/wk-form4_1795649793.xml"
     },
     {
-      "uid": "TMS|Moore Evan Charles|2026-11-23|29104.0|4.41",
-      "symbol": "TMS",
-      "companyName": "Teamshares Inc",
-      "reportingName": "Moore Evan Charles",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 18:36 ET",
-      "shares": 29104.0,
-      "price": 4.41,
-      "totalValue": 128348.64,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/2048951/000162828026076029/wk-form4_1795649793.xml"
-    },
-    {
       "uid": "NANO|Smith Shane|2026-11-24|71580.0|3.068",
       "symbol": "NANO",
       "companyName": "Forge Nano Holdings, Inc.",
@@ -532,123 +519,6 @@
       "shares": 3342.0,
       "price": 198.2467,
       "totalValue": 662540.47,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|3908.0|213.5499",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 3908.0,
-      "price": 213.5499,
-      "totalValue": 834553.01,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|8460.0|214.4491",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 8460.0,
-      "price": 214.4491,
-      "totalValue": 1814239.39,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|13647.0|215.5179",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 13647.0,
-      "price": 215.5179,
-      "totalValue": 2941172.78,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|13597.0|216.5009",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 13597.0,
-      "price": 216.5009,
-      "totalValue": 2943762.74,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|6648.0|217.5614",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 6648.0,
-      "price": 217.5614,
-      "totalValue": 1446348.19,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|11956.0|218.401",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 11956.0,
-      "price": 218.401,
-      "totalValue": 2611202.36,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|5324.0|219.349",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 5324.0,
-      "price": 219.349,
-      "totalValue": 1167814.08,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|2962.0|220.2396",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 2962.0,
-      "price": 220.2396,
-      "totalValue": 652349.7,
-      "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
-    },
-    {
-      "uid": "COHR|PAGLIUCA STEPHEN G|2026-11-23|1368.0|221.5153",
-      "symbol": "COHR",
-      "companyName": "COHERENT CORP.",
-      "reportingName": "PAGLIUCA STEPHEN G",
-      "title": "",
-      "transactionDate": "2026-11-23",
-      "filingDatetime": "2026-11-25 16:44 ET",
-      "shares": 1368.0,
-      "price": 221.5153,
-      "totalValue": 303032.93,
       "secLink": "https://www.sec.gov/Archives/edgar/data/820318/000089914026001413/form4.xml"
     }
   ]
