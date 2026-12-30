@@ -1,6 +1,45 @@
 {
-  "updated": "2026-12-30 01:37 UTC",
+  "updated": "2026-12-30 08:39 UTC",
   "alerts": [
+    {
+      "uid": "XRPN|SBI Holdings USA, Inc.|2026-12-29|101109.0|7.79",
+      "symbol": "XRPN",
+      "companyName": "Evernorth Holdings Inc.",
+      "reportingName": "SBI Holdings USA, Inc.",
+      "title": "",
+      "transactionDate": "2026-12-29",
+      "filingDatetime": "2026-12-29 20:02 ET",
+      "shares": 101109.0,
+      "price": 7.79,
+      "totalValue": 787639.11,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1446698/000114036126049789/form4.xml"
+    },
+    {
+      "uid": "XRPN|SBI Holdings USA, Inc.|2026-12-28|131901.0|8.26",
+      "symbol": "XRPN",
+      "companyName": "Evernorth Holdings Inc.",
+      "reportingName": "SBI Holdings USA, Inc.",
+      "title": "",
+      "transactionDate": "2026-12-28",
+      "filingDatetime": "2026-12-29 20:02 ET",
+      "shares": 131901.0,
+      "price": 8.26,
+      "totalValue": 1089502.26,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1446698/000114036126049789/form4.xml"
+    },
+    {
+      "uid": "XRPN|SBI Holdings USA, Inc.|2026-12-23|37112.0|7.446",
+      "symbol": "XRPN",
+      "companyName": "Evernorth Holdings Inc.",
+      "reportingName": "SBI Holdings USA, Inc.",
+      "title": "",
+      "transactionDate": "2026-12-23",
+      "filingDatetime": "2026-12-29 20:02 ET",
+      "shares": 37112.0,
+      "price": 7.446,
+      "totalValue": 276335.95,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/1446698/000114036126049789/form4.xml"
+    },
     {
       "uid": "PSUS|Bakst Evan|2026-12-22|13580.0|36.82",
       "symbol": "PSUS",
