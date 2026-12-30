@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-30 08:39 UTC",
+  "updated": "2026-12-30 20:00 UTC",
   "alerts": [
+    {
+      "uid": "STRL|ROSE B ANDREW|2026-12-23|1000.0|296.6068",
+      "symbol": "STRL",
+      "companyName": "STERLING INFRASTRUCTURE, INC.",
+      "reportingName": "ROSE B ANDREW",
+      "title": "",
+      "transactionDate": "2026-12-23",
+      "filingDatetime": "2026-12-30 14:10 ET",
+      "shares": 1000.0,
+      "price": 296.6068,
+      "totalValue": 296606.8,
+      "secLink": "https://www.sec.gov/Archives/edgar/data/874238/000087423826000130/wk-form4_1798657848.xml"
+    },
     {
       "uid": "XRPN|SBI Holdings USA, Inc.|2026-12-29|101109.0|7.79",
       "symbol": "XRPN",
